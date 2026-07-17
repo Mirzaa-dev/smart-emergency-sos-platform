@@ -1,0 +1,12 @@
+{
+  "name": "Smart Emergency SOS Platform",
+  "description": "An emergency SOS platform with one-tap 3-second hold-to-confirm, location tracking, camera capture, audio recording, real-time speech transcription with hazard keyword detection, and a family dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
